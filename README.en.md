@@ -25,7 +25,7 @@ A Dalamud plugin for FINAL FANTASY XIV. Click a single button to enter the game 
 1. Open Dalamud Settings → Experimental → Custom Plugin Repositories, add the URL below, and save:
 
    ```
-   [https://raw.githubusercontent.com/extrant/DalamudPlugins/main/pluginmaster.json](https://raw.githubusercontent.com/extrant/DalamudPlugins/main/pluginmaster.json)
+   https://raw.githubusercontent.com/extrant/DalamudPlugins/main/pluginmaster.json
    ```
 
 2. Search for **Daytrip** in the plugin installer and click Install.

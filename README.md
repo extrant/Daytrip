@@ -25,7 +25,7 @@
 1. 打开 Dalamud 设置 → 实验性 → 自定义插件仓库，添加以下地址并保存：
 
    ```
-   [https://raw.githubusercontent.com/extrant/DalamudPlugins/main/pluginmaster.json](https://raw.githubusercontent.com/extrant/DalamudPlugins/main/pluginmaster.json)
+   https://raw.githubusercontent.com/extrant/DalamudPlugins/main/pluginmaster.json
    ```
 
 2. 在插件安装器中搜索 **Daytrip** 并安装。
