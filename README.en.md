@@ -4,7 +4,7 @@
 
 <p align="center"><a href="README.md">简体中文</a> | <b>English</b></p>
 
-<p align="center">Step into Eorzea straight from the title screen to scout locations and take photos—no login, no game time used.</p>
+<p align="center">Step into Eorzea straight from the title screen to scout locations and take photos—no login, fully offline.</p>
 
 ![Walking into Lower La Noscea from the title screen](docs/screenshot.jpg)
 
@@ -67,9 +67,9 @@ Click the "–" button in the top-right corner to collapse the window into a com
 ## FAQ
 
 <details>
-<summary><b>Does it consume game time or connect to the servers?</b></summary>
+<summary><b>Does it log in or connect to the servers?</b></summary>
 
-No—it never logs in and uses zero game time. As soon as you click start, before loading anything, the plugin cuts off all network access for the entire game process. If the offline self-check fails, it aborts. The game remains offline until closed.
+No. As soon as you click start, before loading anything, the plugin cuts off all network access for the entire game process. If the offline self-check fails, it aborts. The game remains offline until closed.
 
 - Blocks traffic from both the game client and all plugins, including TCP, UDP, ping, and DNS lookups.
 - Allows localhost (loopback) traffic only, such as Posegraph's local recognition backend.
