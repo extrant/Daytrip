@@ -3,5 +3,7 @@
   "Name": "Daytrip",
   "Punchline": "艾欧泽亚一日游：不登录、不耗点卡，在标题界面直接进游戏世界取景拍照。",
   "Description": "停在标题界面就能进入游戏世界，走动取景，再打开游戏自己的 GPose。全程断网，不登录，不耗点卡。\n\n909 张地图，包括城市、野外、迷宫和副本；可以换时间、天气、季节活动布置和副本场地，存取景点，在小地图上双击传送，穿墙，带宠物。\n\n实验插件，可能会崩。用过之后，这次启动不能再正常登录，要玩请重开游戏。\n\nExplore the world and take GPose photos from the title screen, without logging in and fully offline. Experimental: restart the game before a normal login.",
-  "Tags": [ "gpose", "photo", "offline", "拍照" ]
+  "Tags": [ "gpose", "photo", "offline", "拍照" ],
+  "RepoUrl": "https://github.com/extrant/Daytrip",
+  "IconUrl": "https://raw.githubusercontent.com/extrant/Daytrip/main/Daytrip/images/icon.png"
 }

@@ -15,6 +15,11 @@
 		<AssemblySearchPaths>$(DalamudLibPath);$(AssemblySearchPaths)</AssemblySearchPaths>
 	</PropertyGroup>
 
+	<!-- 插件列表里的图标 -->
+	<ItemGroup>
+		<None Include="images\icon.png" CopyToOutputDirectory="PreserveNewest" />
+	</ItemGroup>
+
 	<!-- 系统音频接口，Dalamud 自带 -->
 	<ItemGroup>
 		<Reference Include="TerraFX.Interop.Windows" HintPath="$(DalamudLibPath)TerraFX.Interop.Windows.dll" Private="false" />
