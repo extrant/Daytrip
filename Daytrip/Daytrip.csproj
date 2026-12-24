@@ -1,0 +1,23 @@
+<Project Sdk="Dalamud.NET.SDK/15.0.0">
+
+	<PropertyGroup>
+		<Version>0.2.0.0</Version>
+		<Nullable>enable</Nullable>
+		<AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Description>Explore the world and take GPose photos from the title screen, fully offline.</Description>
+	</PropertyGroup>
+
+	<!-- 国服 XIVLauncherCN 的 Dalamud；不存在时 SDK 回落到国际服默认路径 -->
+	<PropertyGroup Condition="Exists('$(AppData)\XIVLauncherCN\addon\Hooks\dev\Dalamud.dll')">
+		<DalamudLibPath>$(AppData)\XIVLauncherCN\addon\Hooks\dev\</DalamudLibPath>
+		<!-- SDK 早就把国际服的路径写进查找顺序了，要排到它前面才会真的用国服的库 -->
+		<AssemblySearchPaths>$(DalamudLibPath);$(AssemblySearchPaths)</AssemblySearchPaths>
+	</PropertyGroup>
+
+	<!-- 系统音频接口，Dalamud 自带 -->
+	<ItemGroup>
+		<Reference Include="TerraFX.Interop.Windows" HintPath="$(DalamudLibPath)TerraFX.Interop.Windows.dll" Private="false" />
+	</ItemGroup>
+
+</Project>

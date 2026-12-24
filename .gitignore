@@ -1,0 +1,13 @@
+# .NET
+bin/
+obj/
+*.user
+.vs/
+
+# 自己放的歌有版权，不进仓库
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.wav
+*.wma
