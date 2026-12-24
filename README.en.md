@@ -4,149 +4,149 @@
 
 <p align="center"><a href="README.md">简体中文</a> | <b>English</b></p>
 
-<p align="center">Walk into Eorzea and take photos straight from the title screen. No login, no game time used.</p>
+<p align="center">Step into Eorzea straight from the title screen to scout locations and take photos—no login, no game time used.</p>
 
 ![Walking into Lower La Noscea from the title screen](docs/screenshot.jpg)
 
-A Dalamud plugin for FINAL FANTASY XIV. Press one button to enter the game world, walk to a spot you like, then open the game's own GPose. The game stays offline from that button press until you close it.
+A Dalamud plugin for FINAL FANTASY XIV. Click a single button to enter the game world, walk to your favorite spot, and open the game's built-in GPose. From the moment you click start until you close the game, the client stays completely offline.
 
-- **909 maps**: cities, fields, dungeons, trials, raids and housing. Click a photo card to go there.
-- **Stand anywhere**: double-click the map to teleport, nudge yourself in any direction, remove invisible walls, walk through solid ones.
-- **Choose the light**: change the time, the weather and the seasonal event decorations.
-- **Duty arenas**: switch arenas, floors, doors and mechanisms. Each duty starts out the way it looks at the beginning.
-- **Photo spots**: save your position, facing and camera and come back in one click. The 340 Sightseeing Log vistas are included.
-- **Minions**: summon any of them and play their little actions.
+- **909 maps**: Cities, overworld zones, dungeons, trials, raids, and housing districts—just click a preview card to go.
+- **Stand anywhere**: Double-click the map to teleport, nudge your position in any direction, remove invisible walls, and walk through solid obstacles.
+- **Set the mood**: Adjust the time of day, weather, and seasonal event decorations on the fly.
+- **Duty arenas**: Switch arenas, floors, doors, and mechanisms. Duties load in their default starting state.
+- **Photo spots**: Save your exact position, facing, and camera angle to return in one click. All 340 Sightseeing Log vistas are built in.
+- **Minions**: Summon any minion and trigger their idle animations.
 
-> **This plugin is experimental and may crash.** After using it, you can't log in normally until you restart the game.
-> It has only been tested on the Chinese client. Third-party plugins are not supported by the game's operators; use it at your own risk.
+> **This plugin is experimental and may crash.** Once used, you cannot log in normally during the same session—restart the game to play online again.
+> Tested on the Chinese client only. Third-party plugins are not supported by SQUARE ENIX; use at your own risk.
 
 ## Install
 
-1. Open Dalamud Settings → Experimental → Custom Plugin Repositories, add this address and save:
+1. Open Dalamud Settings → Experimental → Custom Plugin Repositories, add the URL below, and save:
 
    ```
-   https://raw.githubusercontent.com/extrant/DalamudPlugins/main/pluginmaster.json
+   [https://raw.githubusercontent.com/extrant/DalamudPlugins/main/pluginmaster.json](https://raw.githubusercontent.com/extrant/DalamudPlugins/main/pluginmaster.json)
    ```
 
-2. Search for **Daytrip** in the plugin installer and install it.
+2. Search for **Daytrip** in the plugin installer and click Install.
 
-If you used OfflineGPose before: this is the same plugin under a new name. Disable the old one first, then enable this one. Your settings, favorites and photo spots move over automatically.
+**Migrating from OfflineGPose:** This is the same plugin under a new name. Disable the old plugin before enabling Daytrip—your settings, favorites, and saved photo spots will carry over automatically.
 
-## How to use
+## How to Use
 
-The interface is in Chinese only, so the button labels are given below with their meaning.
+The plugin UI is currently in Chinese only; English translations for the button labels are provided below.
 
-1. Start the game and wait on the title screen until the menu appears.
-2. Click 「从格里达尼亚开始」 (*Start from Gridania*), or 「选别的地图」 (*Choose another map*) to go straight somewhere else.
-3. Walk to your spot and click 「进入 GPose」 (*Enter GPose*). When you're done, click 「退出 GPose」 (*Leave GPose*); you can move on and enter it again.
+1. Launch the game and wait on the title screen until the main menu appears.
+2. Click 「从格里达尼亚开始」 (*Start from Gridania*), or 「选别的地图」 (*Choose another map*) to jump straight to a specific zone.
+3. Move to your desired spot and click 「进入 GPose」 (*Enter GPose*). Click 「退出 GPose」 (*Leave GPose*) when done to reposition and shoot again.
 4. Click 「关闭游戏」 (*Close the game*) when you're finished.
 
-When you log in normally, the plugin turns itself off and hides its window. It comes back when you return to the title screen.
+When you log in normally, Daytrip disables itself and hides its window automatically, reappearing only when you return to the title screen.
 
-### Photos of yourself and your friends
+### Photographing Yourself and Friends
 
-You start out as a placeholder character. To photograph yourself or a friend, enter GPose, add an actor with [Brio](https://github.com/Etheirys/Brio), then:
+You spawn as a placeholder character. To photograph yourself or friends, open GPose, spawn an actor using [Brio](https://github.com/Etheirys/Brio), and then:
 
-- **Yourself**: apply a design you saved in Glamourer.
-- **A friend**: load the MCDF file they gave you.
+- **Yourself**: Apply a saved design from Glamourer.
+- **Friends**: Load an MCDF file shared by them.
 
-### The seven tabs
+### The Seven Tabs
 
-| Tab | What it does |
+| Tab | Description |
 |---|---|
-| 地点 (*Places*) | Search, favorites and recently visited. Click a card to go there |
-| 地图 (*Map*) | Scroll to zoom, drag to pan, double-click to teleport. Can pop out into its own window |
-| 取景点 (*Photo spots*) | 「存下这里」 (*Save this spot*) remembers your facing and camera and takes a small picture. The Sightseeing Log vistas are listed below |
-| 走位 (*Movement*) | Move forward, back, left, right, up or down relative to your character; one floor up or down; teleport by coordinates; run faster; walk through all walls |
-| 氛围 (*Atmosphere*) | Drag the sky strip to set the time, change the weather, pick seasonal decorations, turn the music on or off |
-| 场景 (*Scene*) | Switch arenas, map versions, story-dependent layouts, floors, doors and mechanisms. Only what the current map has is listed |
-| 宠物 (*Minions*) | Summon a minion and click its actions. 「重复」 (*Repeat*) keeps the action going |
+| 地点 (*Places*) | Search, favorite, and browse recently visited maps. Click any card to travel |
+| 地图 (*Map*) | Scroll to zoom, drag to pan, double-click to teleport. Can be popped out into a standalone window |
+| 取景点 (*Photo spots*) | 「存下这里」 (*Save this spot*) records your facing, camera, and a thumbnail; Sightseeing Log vistas are listed below |
+| 走位 (*Movement*) | Nudge forward, back, left, right, up, or down relative to facing; move up/down a floor; teleport by coordinates; boost run speed; toggle noclip |
+| 氛围 (*Atmosphere*) | Drag the sky bar to set time, switch weather, toggle seasonal decorations, and control music |
+| 场景 (*Scene*) | Toggle arenas, map versions, story-dependent layouts, floors, doors, and mechanisms (only options available for the current map are shown) |
+| 宠物 (*Minions*) | Summon a minion and play its actions. Toggle 「重复」 (*Repeat*) to loop continuously |
 
-The "–" in the top right corner shrinks the window to a small bar. This happens by itself when you enter GPose, and the window comes back when you leave.
+Click the "–" button in the top-right corner to collapse the window into a compact bar. It collapses automatically upon entering GPose and restores when you leave.
 
 ## FAQ
 
 <details>
-<summary><b>Does it use game time or connect to the servers?</b></summary>
+<summary><b>Does it consume game time or connect to the servers?</b></summary>
 
-It never logs in and uses no game time. After you press start and before anything else happens, the plugin takes the whole game process offline. If its own check fails, it doesn't go any further. The game stays offline until it is closed.
+No—it never logs in and uses zero game time. As soon as you click start, before loading anything, the plugin cuts off all network access for the entire game process. If the offline self-check fails, it aborts. The game remains offline until closed.
 
-- This covers the game itself and every plugin: TCP, UDP, ping and DNS lookups.
-- Only connections within your own computer are allowed, such as Posegraph's local recognition backend.
-- Connections that were already open before you pressed the button aren't closed, but nothing more can be sent through them.
-- Other programs, such as your browser and the launcher, are not affected.
-- Don't disable this plugin while you're offline in the game world.
+- Blocks traffic from both the game client and all plugins, including TCP, UDP, ping, and DNS lookups.
+- Allows localhost (loopback) traffic only, such as Posegraph's local recognition backend.
+- Existing connections opened prior to clicking start are not forcibly terminated, but no further data can be sent through them.
+- Other applications (such as your browser or launcher) are unaffected.
+- Do not disable Daytrip while in an offline session.
 </details>
 
 <details>
 <summary><b>Why can't I log in right after using it?</b></summary>
 
-The game stays offline until it is closed, and it is holding character data that was put together on your computer. Restart the game and everything is back to normal.
+The network block persists until the game closes, and the client has already loaded locally synthesized placeholder character data. Simply restart the game to log in normally.
 </details>
 
 <details>
-<summary><b>Why are the maps empty?</b></summary>
+<summary><b>Why are the maps completely empty?</b></summary>
 
-NPCs, other players and housing furniture are sent by the server, so they don't exist offline. The same goes for some arenas: the floor in the second half of the Shinryu fight, for example, isn't in the map files and can't be shown.
+NPCs, other players, and housing furnishings are sent by the server, so they do not appear offline. The same applies to certain server-controlled arena elements—such as the second-phase floor in the Shinryu encounter—which are absent from local map files.
 </details>
 
 <details>
-<summary><b>Why does nothing happen at the edge of a map?</b></summary>
+<summary><b>Why don't zone lines work at map boundaries?</b></summary>
 
-Zone lines need an answer from the server and would leave you on a black screen, so they are all turned off. Use the 地点 (*Places*) tab to change maps.
+Zone transitions require a server response and would otherwise hang on a black screen, so they are disabled. Use the 地点 (*Places*) tab to switch maps instead.
 </details>
 
 <details>
-<summary><b>How are the weather and scene chosen?</b></summary>
+<summary><b>How are weather and scene states handled?</b></summary>
 
-- Duties start with their original weather and time. If you change them, click the one marked 「默认」 (*Default*) to go back.
-- Some arenas are only visible in a certain weather. Switching to one changes the weather too.
-- Weather that makes arenas overlap and flicker isn't listed.
-- If you've made a mess of a scene, click 「全部恢复」 (*Restore everything*) to load the map again.
-- Names on the 场景 (*Scene*) tab are translated from animation names in the game files. Unknown ones are shown as numbers.
+- Duties load with their original weather and time. After changing them, click 「默认」 (*Default*) to revert.
+- Some arenas only render properly under specific weather conditions; switching to those arenas updates the weather automatically.
+- Weather options that cause overlapping or flickering geometry are filtered out.
+- If a scene gets messy, click 「全部恢复」 (*Restore everything*) to reload the map cleanly.
+- Labels in the 场景 (*Scene*) tab are translated from internal animation names; unrecognized entries are displayed as raw IDs.
 </details>
 
 <details>
-<summary><b>Can I change the opening music?</b></summary>
+<summary><b>Can I customize the background music?</b></summary>
 
-With the Starlight Celebration selected, the game's own carol plays. On the 氛围 (*Atmosphere*) tab, 「放自己的歌」 (*Play your own song*) opens a folder. Put an mp3, m4a, aac, flac, wav or wma file there and it plays instead. It ignores the game's volume settings, so you will hear it even when the game is muted. You can turn the music off on the same tab. After a plugin update you need to put the file there again.
+Selecting the Starlight Celebration layout plays the game's built-in carol. In the 氛围 (*Atmosphere*) tab, clicking 「放自己的歌」 (*Play your own song*) opens a folder where you can drop `mp3`, `m4a`, `aac`, `flac`, `wav`, or `wma` files to play instead. Custom tracks bypass the game's volume controls (playing even if the game is muted) and can be toggled off on the same tab. You will need to re-add your tracks after a plugin update.
 </details>
 
 <details>
-<summary><b>What if it crashes or gets stuck?</b></summary>
+<summary><b>What if it crashes or gets stuck loading?</b></summary>
 
-If a map hasn't finished loading after a minute and a half, the plugin reports a failure and you can simply pick another one.
+If a map fails to finish loading within 90 seconds, the plugin will time out and report an error so you can pick another map.
 
-For anything else, please open an [issue](https://github.com/extrant/Daytrip/issues). Say which map you went to and what you clicked, and attach the latest log:
+For other bugs, please open an [issue](https://github.com/extrant/Daytrip/issues) with the map name, what you clicked, and your latest log file:
 
 ```
 %APPDATA%\XIVLauncherCN\pluginConfigs\Daytrip\offline_*.log
 ```
 
-On the international launcher the folder is `XIVLauncher` instead of `XIVLauncherCN`. Logs contain no real character names or account details.
+*(For the international launcher, replace `XIVLauncherCN` with `XIVLauncher`.)* Logs do not contain real character names or account information.
 </details>
 
 <details>
-<summary><b>Why do other plugins show a character called 「离线拍照」?</b></summary>
+<summary><b>Why do other plugins show a character named 「离线拍照」?</b></summary>
 
-That's the placeholder character. Other plugins think you logged in with it and may save a separate configuration for it. Your own characters are not affected.
+That is Daytrip's placeholder character. Other plugins treat it as a logged-in character and may create a separate profile for it, leaving your actual characters untouched.
 </details>
 
 ## Building
 
-You need the .NET 10 SDK and an installed Dalamud. The one from the Chinese launcher, XIVLauncherCN, is used first if present.
+Requires the .NET 10 SDK and an existing Dalamud installation (automatically prioritizes `XIVLauncherCN` if present).
 
 ```
 dotnet build Daytrip/Daytrip.csproj -c Release
 ```
 
-The package is written to `Daytrip/bin/Release/Daytrip/latest.zip`. Songs placed next to the dll are left out of it.
+The built package is output to `Daytrip/bin/Release/Daytrip/latest.zip`. Custom music files placed next to the DLL are excluded from the package.
 
 ## Credits
 
 - [Dalamud](https://github.com/goatcorp/Dalamud) and [FFXIVClientStructs](https://github.com/aers/FFXIVClientStructs)
-- The source code of TitleEdit, Hyperborea, A Realm Recorded and Brio was read during research to understand how the game works
+- Research drew upon the source code of TitleEdit, Hyperborea, A Realm Recorded, and Brio to understand the relevant game internals
 
 ## License
 
-[MIT](LICENSE). FINAL FANTASY XIV and its assets are copyright of SQUARE ENIX. This project is not affiliated with SQUARE ENIX.
+[MIT](LICENSE). FINAL FANTASY XIV and all related assets are copyright © SQUARE ENIX. This project is not affiliated with SQUARE ENIX.
