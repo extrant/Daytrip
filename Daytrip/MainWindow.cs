@@ -167,7 +167,7 @@ internal sealed class MainWindow : Window
     {
         var why = _session.WhyNotReady() ?? (_places.Error is { } broken ? $"地图列表读不出来：{broken}" : null);
         ImGui.PushStyleColor(ImGuiCol.Text, Ui.Soft);
-        ImGui.TextUnformatted(why ?? "不登录、不耗点卡，直接进游戏世界。全程断网，拍完要重启游戏才能登录。");
+        ImGui.TextUnformatted(why ?? "无需登录，直接进游戏世界。全程断网，拍完要重启游戏才能登录。");
         ImGui.PopStyleColor();
         if (_session.Problem is { } problem) ImGui.TextColored(Ui.Warning, problem);
         ImGui.Dummy(new Vector2(0, 2) * Ui.Scale);
