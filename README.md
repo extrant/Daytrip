@@ -2,6 +2,8 @@
 
 <h1 align="center">Daytrip · 一日游</h1>
 
+<p align="center"><b>简体中文</b> | <a href="README.en.md">English</a></p>
+
 <p align="center">停在标题界面，不登录、不耗点卡，直接走进艾欧泽亚取景拍照。</p>
 
 ![在标题界面走进拉诺西亚低地](docs/screenshot.jpg)
@@ -142,14 +144,6 @@ dotnet build Daytrip/Daytrip.csproj -c Release
 
 - [Dalamud](https://github.com/goatcorp/Dalamud) 和 [FFXIVClientStructs](https://github.com/aers/FFXIVClientStructs)
 - 调研时读过 TitleEdit、Hyperborea、A Realm Recorded 和 Brio 的源码，从中了解了游戏的相关机制
-
-## English
-
-Daytrip lets you walk around the game world and take GPose photos straight from the title screen, without logging in and fully offline. 909 maps, with control over time, weather, seasonal decorations and duty arenas, plus saved photo spots and minions.
-
-Install: add `https://raw.githubusercontent.com/extrant/DalamudPlugins/main/pluginmaster.json` as a custom plugin repository in Dalamud, then search for **Daytrip**.
-
-This is experimental and may crash. After using it, restart the game before logging in normally. The interface is in Chinese, and it has only been tested on the Chinese client.
 
 ## 许可证
 
